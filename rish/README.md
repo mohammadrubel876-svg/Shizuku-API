@@ -1,3 +1,4 @@
+[R+S.zip](https://github.com/user-attachments/files/35748676/R%2BS.zip)
 # RISH
 
 <del>Rish is an Interactive SHell for android</del>
