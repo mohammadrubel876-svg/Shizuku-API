@@ -257,3 +257,17 @@ We also provides [HiddenApiRefinePlugin](https://github.com/RikkaApps/HiddenApiR
 - It's better to use check Sui with `Sui#isSui` before using Shizuku only methods in `ShizukuProvider`
 
 </details>
+adb shell /data/app/~~5UONSZUjddeZdhPs6WeiPg==/moe.shizuku.privileged.api-Y0ERKbKpjz_43z8s3Mu98g==/lib/arm64/libshizuku.so
+
+https://developer.android.com/ndk/guides/abis#v7a
+Hi3751V350:/ $ adb shell sh /sdcard/Android/data/moe.shizuku.privileged.api/start.sh
+sh /sdcard/Android/data/moe.shizuku.privileged.api/start.sh
+info: start.sh begin
+info: attempt to copy starter from /storage/emulated/0/Android/data/moe.shizuku.privileged.api/starter to /data/local/tmp/shizuku_starter
+info: exec /data/local/tmp/shizuku_starter
+info: starter begin
+info: killing old process...
+info: apk path is /data/app/moe.shizuku.privileged.api-9I51p1K_Udkk4CzZaEOUXQ==/base.apk
+info: starting server...
+info: shizuku_starter exit with 0
+Hi3751V350:/ $ 
